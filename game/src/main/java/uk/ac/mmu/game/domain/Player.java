@@ -1,4 +1,4 @@
-package uk.ac.mmu.game;
+package uk.ac.mmu.game.domain;
 
 public class Player {
     private final Colour colour;
